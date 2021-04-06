@@ -39,6 +39,32 @@ git commit -m "test"
 Un comando muy utilizado es: ``npm install``. Lo usaremos a menudo
 
 
+### Tablas
+Podemos incluir tablas:
+
+|Día | Examen |Observaciones|
+|:---|---:|:---:|
+|Lunes| ECMA|evaluacion|
+|Martes|Redes|control|
+|Miercoles|HTML|recuperacion|
+
+
+### comentarios
+<!--- esto es un comentario. Alineacion de tablas :--- :---: ---:       --->
+
+### Formatos básicos
+|Estilo|Resultado|
+|:---|:---:|
+|negrita|**texto**|
+|cursiva|*texto*|
+|tachado|~~texto~~|
+|cursiva y negrita|**texto _texto_ texto**|
+|negrita y cursiva|***texto***|
+
+
+### IMAGENES
+![Imagen](https://markdown.es/wp-content/uploads/2015/08/Guia-Markdown-en-espanol.jpg)
+<img src="https://markdown.es/wp-content/uploads/2015/08/Guia-Markdown-en-espanol.jpg" width="30%" heigth="30%">
 
 
 [md]:<https://markdown.es/>
