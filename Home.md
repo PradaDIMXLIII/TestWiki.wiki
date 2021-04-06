@@ -6,4 +6,3 @@ Welcome to the TestWiki wiki!
 
 cambios nuevos desde github
 
-[Home](#Home)
